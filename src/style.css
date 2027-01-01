@@ -1,0 +1,9 @@
+:root { --sea: #123c44; --line: #7fd1c1; --sand: #f2dfb8; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--sea); color: var(--sand); font-family: system-ui, sans-serif; overflow: hidden; }
+canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; }
+header { position: fixed; top: 1.5rem; left: 1.5rem; z-index: 1; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .75rem; }
+a { color: var(--line); }
+#label { position: fixed; pointer-events: none; transform: translate(-50%, -150%);
+  background: var(--sand); color: var(--sea); padding: .3rem .7rem; border-radius: 4px; white-space: nowrap; }

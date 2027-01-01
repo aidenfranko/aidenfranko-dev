@@ -1,34 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <title>Aiden Franko | Frontend Developer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aiden Franko, frontend developer</title>
+  <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
-
-  <main class="intro">
+  <!-- Real HTML: readable by recruiters, search engines and screen readers -->
+  <header>
     <h1>Aiden Franko</h1>
-    <p class="tagline">Frontend developer. React, Three.js, Solana.</p>
-    <p class="status">Portfolio in progress. Projects coming soon.</p>
-
-    <nav class="links" aria-label="Profiles">
-      <a href="https://github.com/aidenfranko">GitHub</a>
-      <a href="https://x.com/franko_aiden">X</a>
+    <p>Frontend developer in San Diego</p>
+    <nav>
+      <!-- TODO: swap each # for your real link -->
+      <a href="#">VanLife</a>
+      <a href="#">Frontend Mentor</a>
+      <a href="#">GitHub</a>
     </nav>
-
-    <section id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      <div id="project-list"></div>
-    </section>
-
-  </main>
-
-  <footer>
-    <small>&copy; <span id="year">2026</span> Aiden Franko</small>
-  </footer>
-
-  <script src="js/main.js"></script>
+  </header>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="label" hidden></div>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
